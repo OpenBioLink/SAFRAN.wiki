@@ -5,6 +5,11 @@ The properties file should have the following format:
 ...
 ```
 
+* [General properties](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#general-properties)
+* [Performance properties](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#performance-properties)
+* [Trial properties](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#trial-properties)
+
+
 An example of a properties file can be found [here](https://github.com/OpenBioLink/IRIFAB/raw/master/binaries/config-apply.properties).
 
 
