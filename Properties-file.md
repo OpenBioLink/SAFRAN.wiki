@@ -1,9 +1,11 @@
-The properties file should have the following format 
+The properties file should have the following format:
 ```
 {KEY} = {VALUE}
 {KEY} = {VALUE}
 ...
 ```
+
+An example of a properties file can be found [here](https://github.com/OpenBioLink/IRIFAB/raw/master/binaries/config-apply.properties).
 
 
 | Key                           | Value type     | Description                                                  | Default |
