@@ -1,5 +1,3 @@
-# Performance
-
 ## Test runs
 
 Performance test performed on ***Windows*** on an Intel i7-6500U CPU @ 2.50GHz, 2 Cores, 4 Logical Processors. Almost all results were averaged over 10 runs (Except runs taking longer than 4 hours).
