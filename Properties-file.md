@@ -10,7 +10,7 @@ The properties file should have the following format:
 * [Trial properties](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#trial-properties)
 
 
-An example of a properties file can be found [here](https://github.com/OpenBioLink/IRIFAB/raw/master/binaries/config-apply.properties).
+An example of a properties file can be found [here](https://raw.githubusercontent.com/OpenBioLink/IRIFAB/master/resources/binaries/config-apply.properties).
 
 
 ## General properties
