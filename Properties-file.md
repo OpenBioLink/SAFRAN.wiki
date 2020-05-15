@@ -28,9 +28,6 @@ An example of a properties file can be found [here](https://raw.githubuserconten
 | WORKER_THREADS                | Integer        | Amount of threads that are started to compute the ranked results. | 3                               |
 | THRESHOLD_CORRECT_PREDICTIONS | Integer        | The threshold for the number of correct prediction created with the refined rule. | 2                               |
 | THRESHOLD_CONFIDENCE          | Floating point | The threshold for the confidence of the refined rule         | 0.001                           |
-| FAST                          | [0\|1]         | If 0 the original rule engine is used (for each testtriple -> for each rule)<br />If 1 a faster version is used which caches intermediate results and requires more memory | 0                               |
-| DISCRIMINATION_UNIQUE         | [0\|1]         | If 1 the unique results are calculated before discrimination.  (Original 1, More performant: 0) | 1                               |
-| INTERMEDIATE_DISCRIMINATION   | [0\|1]         | If 1 not only the final results are discriminated, but also intermediate results, see DISCRIMINATION_BOUND | 0                               |
 
 ## Performance properties
 
