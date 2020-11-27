@@ -6,9 +6,9 @@ The properties file should have the following format:
 ```
 
 * [General properties](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#general-properties)
-* [ACTION calcjacc](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#action-calcjacc)
+* [ACTION calcjacc](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#ACTION-calcjacc)
 * [ACTION learnnrnoisy](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#ACTION-learnnrnoisy)
-* [ACTION applynrnoisy](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#ACTION:-applynrnoisy)
+* [ACTION applynrnoisy](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#ACTION-applynrnoisy)
 * [ACTION applynoisyonly | applymaxonly ](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#ACTION-applynoisyonly-|-applymaxonly)
 * [Trial properties](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#trial-properties)
 
@@ -40,7 +40,7 @@ Calculates the similarity matrices (Jaccard index) of all relations used for agg
 | RESOLUTION   | Integer                | Sets the accuracy of the Jaccard estimation. The number of hash functions used in MinHash (f.e. RESOLUTION = 200 --> 200 hash functions --> Max resolution of Jaccard 1/200) | 200     |
 | SEED         | Integer                | Seed for generating hash functions used in MinHash           | 0       |
 
-## ACTION: learnnrnoisy
+## ACTION learnnrnoisy
 
 Learns the optimal thresholds for clustering the rules on similarity. There are two possible search strategies: grid search and random search. 
 
@@ -56,15 +56,15 @@ Learns the optimal thresholds for clustering the rules on similarity. There are 
 | RESOLUTION   | Integer                | Determines smallest possible (1/RESOLUTION) change of the threshold. (Amount of iterations used in grid search strategy, Limitation of search space in random search) | 200                        |
 | SEED         | Integer                | Seed for the sampling of thresholds used in random search strategy | 0                          |
 
-## ACTION: applynrnoisy
+## ACTION applynrnoisy
 
 | Key                  | Value type        | Description                                                  | Default         |
 | -------------------- | ----------------- | ------------------------------------------------------------ | --------------- |
 | PATH_CLUSTER         | Valid path (file) | Path to file containing clustering results                   | cluster.txt     |
 | PATH_OUTPUT          | Valid path (file) | Path to file used for storing predictions                    | predictions.txt |
-| DISCRIMINATION_BOUND | Integer           | Discriminates rules which result sets have more elements than this bound. (Also used for limiting memory consumption) | 4000            |
+| DISCRIMINATION_BOUND | Integer           | Discriminates rules which result sets have more elements than this bound. (Also used for limiting memory consumption.) 0 means no limit. | 0            |
 
-## ACTION: applynoisyonly | applymaxonly
+## ACTION applynoisyonly | applymaxonly
 
 | Key                  | Value type        | Description                                                  | Default         |
 | -------------------- | ----------------- | ------------------------------------------------------------ | --------------- |
