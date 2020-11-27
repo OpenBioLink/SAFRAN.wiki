@@ -6,10 +6,10 @@ The properties file should have the following format:
 ```
 
 * [General properties](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#general-properties)
-* [ACTION: calcjacc](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#ACTION: calcjacc)
-* [ACTION: learnnrnoisy](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#ACTION: learnnrnoisy)
-* [ACTION: applynrnoisy](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#ACTION: applynrnoisy)
-* [ACTION: applynoisyonly | applymaxonly ](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#ACTION: ACTION: applynoisyonly | applymaxonly)
+* [ACTION: calcjacc](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#ACTION:-calcjacc)
+* [ACTION: learnnrnoisy](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#ACTION:-learnnrnoisy)
+* [ACTION: applynrnoisy](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#ACTION:-applynrnoisy)
+* [ACTION: applynoisyonly | applymaxonly ](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#ACTION-applynoisyonly-|-applymaxonly)
 * [Trial properties](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#trial-properties)
 
 
