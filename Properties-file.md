@@ -6,10 +6,10 @@ The properties file should have the following format:
 ```
 
 * [General properties](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#general-properties)
-* [ACTION: calcjacc](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#action:-calcjacc)
-* [ACTION: learnnrnoisy](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#ACTION:-learnnrnoisy)
-* [ACTION: applynrnoisy](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#ACTION:-applynrnoisy)
-* [ACTION: applynoisyonly | applymaxonly ](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#ACTION-applynoisyonly-|-applymaxonly)
+* [ACTION calcjacc](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#action-calcjacc)
+* [ACTION learnnrnoisy](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#ACTION-learnnrnoisy)
+* [ACTION applynrnoisy](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#ACTION:-applynrnoisy)
+* [ACTION applynoisyonly | applymaxonly ](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#ACTION-applynoisyonly-|-applymaxonly)
 * [Trial properties](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#trial-properties)
 
 
@@ -30,7 +30,7 @@ Are used/Should be set for every action.
 | TOP_K_OUTPUT             | Integer           | The top-k results that are after filtering kept in the results. | 10          |
 | WORKER_THREADS           | Integer           | Amount of threads that are used for computation. (-1 means all threads are used) | -1          |
 
-## ACTION: calcjacc
+## ACTION calcjacc
 
 Calculates the similarity matrices (Jaccard index) of all relations used for aggregating with non-redundant noisy-or. The Jaccard index is estimated using MinHash. Output: Binary files storing the Jaccard indices between rules for each relation.
 
