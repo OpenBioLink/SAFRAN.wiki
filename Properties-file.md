@@ -25,7 +25,7 @@ Are used/Should be set for every action.
 | PATH_TEST                | Valid path (file) | Path to test file (absolute or relative)                     | test.txt    |
 | PATH_VALID               | Valid path (file) | Path to validation file (absolute or relative)               | valid.txt   |
 | PATH_RULES               | Valid path (file) | Path to rule set file (absolute or relative)                 | rules.txt   |
-| DISCRIMINATION_BOUND | Integer           | Discriminates rules which result sets have more elements than this bound. (Also used for limiting memory consumption.) 0 means no limit. | 0            |
+| DISCRIMINATION_BOUND | Integer           | Discriminates rules which result sets have more elements than this bound. (Also used for limiting memory consumption.) 0 means no limit. | 4000            |
 | UNSEEN_NEGATIVE_EXAMPLES | Integer           | The number of negative examples for which we assume that they exist, however, we have not seen them. Rules with high coverage are favoured the higher the chosen number. | 5           |
 | REFLEXIV_TOKEN           | String            | Token used for substitution of reflexive rules. (Used if ruleset was trained with REWRITE_REFLEXIV = TRUE) | me_myself_i |
 | TOP_K_OUTPUT             | Integer           | The top-k results that are after filtering kept in the results. | 10          |
