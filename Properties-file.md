@@ -25,6 +25,7 @@ Are used/Should be set for every action.
 | PATH_TEST                | Valid path (file) | Path to test file (absolute or relative)                     | test.txt    |
 | PATH_VALID               | Valid path (file) | Path to validation file (absolute or relative)               | valid.txt   |
 | PATH_RULES               | Valid path (file) | Path to rule set file (absolute or relative)                 | rules.txt   |
+| DISCRIMINATION_BOUND | Integer           | Discriminates rules which result sets have more elements than this bound. (Also used for limiting memory consumption.) 0 means no limit. | 0            |
 | UNSEEN_NEGATIVE_EXAMPLES | Integer           | The number of negative examples for which we assume that they exist, however, we have not seen them. Rules with high coverage are favoured the higher the chosen number. | 5           |
 | REFLEXIV_TOKEN           | String            | Token used for substitution of reflexive rules. (Used if ruleset was trained with REWRITE_REFLEXIV = TRUE) | me_myself_i |
 | TOP_K_OUTPUT             | Integer           | The top-k results that are after filtering kept in the results. | 10          |
@@ -36,6 +37,7 @@ Calculates the similarity matrices (Jaccard index) of all relations used for agg
 
 | Key          | Value type             | Description                                                  | Default |
 | ------------ | ---------------------- | ------------------------------------------------------------ | ------- |
+| General properties (see table above) | |  | |
 | PATH_JACCARD | Valid path (directory) | Path to the directory used for storing the binary similarity matrix files | jaccard |
 | RESOLUTION   | Integer                | Sets the accuracy of the Jaccard estimation. The number of hash functions used in MinHash (f.e. RESOLUTION = 200 --> 200 hash functions --> Max resolution of Jaccard 1/200) | 200     |
 | SEED         | Integer                | Seed for generating hash functions used in MinHash           | 0       |
@@ -62,22 +64,12 @@ Learns the optimal thresholds for clustering the rules on similarity. There are 
 | -------------------- | ----------------- | ------------------------------------------------------------ | --------------- |
 | PATH_CLUSTER         | Valid path (file) | Path to file containing clustering results                   | cluster.txt     |
 | PATH_OUTPUT          | Valid path (file) | Path to file used for storing predictions                    | predictions.txt |
-| DISCRIMINATION_BOUND | Integer           | Discriminates rules which result sets have more elements than this bound. (Also used for limiting memory consumption.) 0 means no limit. | 0            |
 
 ## ACTION applynoisyonly | applymaxonly
 
 | Key                  | Value type        | Description                                                  | Default         |
 | -------------------- | ----------------- | ------------------------------------------------------------ | --------------- |
 | PATH_OUTPUT          | Valid path (file) | Path to file used for storing predictions                    | predictions.txt |
-| DISCRIMINATION_BOUND | Integer           | Discriminates rules which result sets have more elements than this bound. (Also used for limiting memory consumption) | 4000            |
-
-## Performance properties
-
-| Key                         | Value type | Description                                                  | Default |
-| --------------------------- | ---------- | ------------------------------------------------------------ | ------- |
-| FAST                        | [0\|1]     | If 0 the original rule engine is used (for each testtriple -> for each rule)<br />If 1 a faster version is used which caches intermediate results and requires more memory | 0       |
-| DISCRIMINATION_UNIQUE       | [0\|1]     | If 1 the unique results are calculated before discrimination.  (Original 1, More performant: 0) | 1       |
-| INTERMEDIATE_DISCRIMINATION | [0\|1]     | If 1 not only the final results are discriminated, but also intermediate results, see DISCRIMINATION_BOUND | 0       |
 
 ## Trial properties
 
