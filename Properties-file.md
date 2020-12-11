@@ -37,7 +37,7 @@ Calculates the similarity matrices (Jaccard index) of all relations used for agg
 
 | Key          | Value type             | Description                                                  | Default |
 | ------------ | ---------------------- | ------------------------------------------------------------ | ------- |
-| General properties (see table above) | |  | |
+| | | General properties (see table above) | |
 | PATH_JACCARD | Valid path (directory) | Path to the directory used for storing the binary similarity matrix files | jaccard |
 | RESOLUTION   | Integer                | Sets the accuracy of the Jaccard estimation. The number of hash functions used in MinHash (f.e. RESOLUTION = 200 --> 200 hash functions --> Max resolution of Jaccard 1/200) | 200     |
 | SEED         | Integer                | Seed for generating hash functions used in MinHash           | 0       |
@@ -50,6 +50,7 @@ Learns the optimal thresholds for clustering the rules on similarity. There are 
 
 | Key          | Value type             | Description                                                  | Default                    |
 | ------------ | ---------------------- | ------------------------------------------------------------ | -------------------------- |
+| | | General properties (see table above) | |
 | PATH_JACCARD | Valid path (directory) | Path to the directory containing the binary similarity matrix files | jaccard                    |
 | PATH_CLUSTER | Valid path (file)      | Path to file used for storing clustering results             | cluster.txt                |
 | BUFFER_SIZE  | Integer                | Buffer size (in amount of integers, 4 byte) used to limit memory consumption of buffering previously inferred rules. Should only be set if running out of memory. (2500000000 --> ~10 GB) | Maximum unsigned long long |
@@ -62,6 +63,7 @@ Learns the optimal thresholds for clustering the rules on similarity. There are 
 
 | Key                  | Value type        | Description                                                  | Default         |
 | -------------------- | ----------------- | ------------------------------------------------------------ | --------------- |
+| | | General properties (see table above) | |
 | PATH_CLUSTER         | Valid path (file) | Path to file containing clustering results                   | cluster.txt     |
 | PATH_OUTPUT          | Valid path (file) | Path to file used for storing predictions                    | predictions.txt |
 
@@ -69,6 +71,7 @@ Learns the optimal thresholds for clustering the rules on similarity. There are 
 
 | Key                  | Value type        | Description                                                  | Default         |
 | -------------------- | ----------------- | ------------------------------------------------------------ | --------------- |
+| | | General properties (see table above) | |
 | PATH_OUTPUT          | Valid path (file) | Path to file used for storing predictions                    | predictions.txt |
 
 ## Trial properties
