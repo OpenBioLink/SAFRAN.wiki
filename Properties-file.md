@@ -12,9 +12,6 @@ The properties file should have the following format:
 * [ACTION applynoisyonly | applymaxonly ](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#action-applynoisyonly--applymaxonly)
 * [Trial properties](https://github.com/OpenBioLink/IRIFAB/wiki/Properties-file#trial-properties)
 
-
-An example of a properties file can be found [here](https://raw.githubusercontent.com/OpenBioLink/IRIFAB/master/resources/binaries/config-apply.properties).
-
 ## General properties
 
 Are used/Should be set for every action.
